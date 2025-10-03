@@ -1,0 +1,79 @@
+{
+  "Index": {
+    "title": "Welcome to BNI Israel Directory",
+    "description": "Find members, browse chapters, and discover the power of BNI.",
+    "membersLink": "Browse Members",
+    "chaptersLink": "Browse Chapters",
+    "analyticsLink": "Network Analytics"
+  },
+  "Navigation": {
+    "home": "Home",
+    "members": "Members",
+    "chapters": "Chapters",
+    "analytics": "Analytics"
+  },
+  "Members": {
+    "title": "All Members",
+    "searchPlaceholder": "Search members...",
+    "filterByProfession": "Filter by Profession",
+    "filterByChapter": "Filter by Chapter",
+    "filterByCity": "Filter by City",
+    "filterByArea": "Filter by Area",
+    "noMembersFound": "No members found matching your criteria.",
+    "clearFilters": "Clear Filters",
+    "profession": "Profession",
+    "chapter": "Chapter",
+    "city": "City",
+    "area": "Area",
+    "contact": "Contact",
+    "phone": "Phone",
+    "email": "Send Message",
+    "viewProfile": "View Profile"
+  },
+  "Chapters": {
+    "title": "All Chapters",
+    "searchPlaceholder": "Search chapters...",
+    "noChaptersFound": "No chapters found matching your criteria.",
+    "membersCount": "Members: {count}",
+    "viewChapter": "View Chapter"
+  },
+  "ChapterDetail": {
+    "membersInChapter": "Members in {chapterName}",
+    "noMembers": "No members in this chapter.",
+    "meetingInfo": "Meeting Information",
+    "meetingDay": "Meeting Day",
+    "meetingTime": "Meeting Time",
+    "meetingLocation": "Meeting Location",
+    "address": "Address"
+  },
+  "MemberCard": {
+    "phone": "Phone",
+    "email": "Send Message",
+    "viewProfile": "View Profile"
+  },
+  "Analytics": {
+    "title": "BNI Israel Network Analytics",
+    "overview": "Overview",
+    "totalMembers": "Total Members",
+    "totalChapters": "Total Chapters",
+    "avgChapterSize": "Average Chapter Size",
+    "dataCompleteness": "Data Completeness",
+    "membersWithPhone": "Members with Phone",
+    "membersWithDescription": "Members with Business Description",
+    "membersWithLogo": "Members with Company Logo",
+    "membersWithCity": "Members with City",
+    "membersWithArea": "Members with Area",
+    "chapterSizeDistribution": "Chapter Size Distribution",
+    "professionAnalysis": "Profession Analysis",
+    "topProfessions": "Top 15 Professions",
+    "topCities": "Top 10 Cities",
+    "topAreas": "Top 10 Areas",
+    "chapterRankings": "Chapter Rankings",
+    "largestChapters": "10 Largest Chapters",
+    "smallestChapters": "10 Smallest Chapters",
+    "mostConnectedChapters": "10 Most Connected Chapters (Business Description)",
+    "chapterName": "Chapter Name",
+    "memberCount": "Member Count",
+    "descriptionCoverage": "Description Coverage"
+  }
+}

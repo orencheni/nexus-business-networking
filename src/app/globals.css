@@ -1,0 +1,186 @@
+@import "tailwindcss";
+
+/* Nexus Design System Variables */
+:root {
+  /* Nexus Color Palette */
+  --nexus-blue-50: #eff6ff;
+  --nexus-blue-100: #dbeafe;
+  --nexus-blue-200: #bfdbfe;
+  --nexus-blue-300: #93c5fd;
+  --nexus-blue-400: #60a5fa;
+  --nexus-blue-500: #3b82f6;
+  --nexus-blue-600: #2563eb;
+  --nexus-blue-700: #1d4ed8;
+  --nexus-blue-800: #1e40af;
+  --nexus-blue-900: #1e3a8a;
+
+  --nexus-teal-50: #f0fdfa;
+  --nexus-teal-100: #ccfbf1;
+  --nexus-teal-200: #99f6e4;
+  --nexus-teal-300: #5eead4;
+  --nexus-teal-400: #2dd4bf;
+  --nexus-teal-500: #14b8a6;
+  --nexus-teal-600: #0d9488;
+  --nexus-teal-700: #0f766e;
+  --nexus-teal-800: #115e59;
+  --nexus-teal-900: #134e4a;
+
+  --nexus-gold-50: #fefce8;
+  --nexus-gold-100: #fef9c3;
+  --nexus-gold-200: #fef08a;
+  --nexus-gold-300: #fde047;
+  --nexus-gold-400: #facc15;
+  --nexus-gold-500: #eab308;
+  --nexus-gold-600: #ca8a04;
+  --nexus-gold-700: #a16207;
+  --nexus-gold-800: #854d0e;
+  --nexus-gold-900: #713f12;
+
+  /* Professional Grays */
+  --nexus-gray-50: #f9fafb;
+  --nexus-gray-100: #f3f4f6;
+  --nexus-gray-200: #e5e7eb;
+  --nexus-gray-300: #d1d5db;
+  --nexus-gray-400: #9ca3af;
+  --nexus-gray-500: #6b7280;
+  --nexus-gray-600: #4b5563;
+  --nexus-gray-700: #374151;
+  --nexus-gray-800: #1f2937;
+  --nexus-gray-900: #111827;
+
+  /* Spacing System */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* Typography */
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-playfair: 'Playfair Display', 'Times New Roman', serif;
+
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-inter);
+  }
+
+  body {
+    background-color: var(--nexus-gray-50);
+    color: var(--nexus-gray-900);
+  }
+
+  /* RTL Support */
+  [dir="rtl"] {
+    text-align: right;
+  }
+
+  [dir="ltr"] {
+    text-align: left;
+  }
+}
+
+@layer components {
+  /* Nexus Component Classes */
+  .nexus-card {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200;
+  }
+
+  .nexus-card-elevated {
+    @apply bg-white rounded-xl shadow-md border border-gray-200;
+  }
+
+  .nexus-card-interactive {
+    @apply bg-white rounded-xl shadow-sm border border-gray-200 transition-all duration-200 cursor-pointer hover:shadow-lg hover:-translate-y-0.5;
+  }
+
+  .nexus-button-primary {
+    @apply bg-blue-500 text-white rounded-lg px-6 py-3 font-semibold text-sm leading-none tracking-wide transition-colors duration-200 hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+  }
+
+  .nexus-button-secondary {
+    @apply bg-transparent text-blue-600 border-2 border-blue-500 rounded-lg px-[calc(0.75rem-2px)] py-[calc(0.75rem-2px)] font-medium text-sm leading-none transition-all duration-200 hover:bg-blue-50 hover:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+  }
+
+  .nexus-input {
+    @apply bg-white border-2 border-gray-200 rounded-lg px-4 py-3 text-base transition-colors duration-200 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/10 w-full;
+  }
+
+  /* Typography Classes */
+  .nexus-text-display {
+    @apply text-5xl lg:text-6xl font-bold leading-tight;
+    font-family: var(--font-playfair);
+  }
+
+  .nexus-text-h1 {
+    @apply text-4xl font-semibold leading-tight;
+    font-family: var(--font-playfair);
+  }
+
+  .nexus-text-h2 {
+    @apply text-3xl font-semibold leading-snug;
+    font-family: var(--font-playfair);
+  }
+
+  .nexus-text-h3 {
+    @apply text-2xl font-semibold leading-snug;
+    font-family: var(--font-playfair);
+  }
+
+  .nexus-text-body-large {
+    @apply text-lg leading-relaxed;
+  }
+
+  .nexus-text-body {
+    @apply text-base leading-relaxed;
+  }
+
+  .nexus-text-body-small {
+    @apply text-sm leading-snug;
+  }
+
+  /* Line clamp utilities */
+  .line-clamp-1 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+  }
+
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}

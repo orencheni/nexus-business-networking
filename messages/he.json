@@ -1,0 +1,86 @@
+{
+  "Index": {
+    "title": "ברוכים הבאים למדריך BNI ישראל",
+    "description": "מצא חברים, עיין בקבוצות וגלה את הכוח של BNI.",
+    "membersLink": "עיין בחברים",
+    "chaptersLink": "עיין בקבוצות",
+    "analyticsLink": "נתוני רשת"
+  },
+  "navigation": {
+    "home": "בית",
+    "members": "חברים",
+    "chapters": "קבוצות",
+    "analytics": "נתונים",
+    "fieldAnalysis": "ניתוח שדות"
+  },
+  "Navigation": {
+    "home": "בית",
+    "members": "חברים",
+    "chapters": "קבוצות",
+    "analytics": "נתונים"
+  },
+  "Members": {
+    "title": "כל החברים",
+    "searchPlaceholder": "חפש חברים...",
+    "filterByProfession": "סנן לפי מקצוע",
+    "filterByChapter": "סנן לפי קבוצה",
+    "filterByCity": "סנן לפי עיר",
+    "filterByArea": "סנן לפי אזור",
+    "noMembersFound": "לא נמצאו חברים התואמים את הקריטריונים שלך.",
+    "clearFilters": "נקה פילטרים",
+    "profession": "מקצוע",
+    "chapter": "קבוצה",
+    "city": "עיר",
+    "area": "אזור",
+    "contact": "צור קשר",
+    "phone": "טלפון",
+    "email": "שלח הודעה",
+    "viewProfile": "צפה בפרופיל"
+  },
+  "Chapters": {
+    "title": "כל הקבוצות",
+    "searchPlaceholder": "חפש קבוצות...",
+    "noChaptersFound": "לא נמצאו קבוצות התואמים את הקריטריונים שלך.",
+    "membersCount": "חברים: {count}",
+    "viewChapter": "צפה בקבוצה"
+  },
+  "ChapterDetail": {
+    "membersInChapter": "חברים בקבוצה {chapterName}",
+    "noMembers": "אין חברים בקבוצה זה.",
+    "meetingInfo": "מידע על פגישה",
+    "meetingDay": "יום פגישה",
+    "meetingTime": "שעת פגישה",
+    "meetingLocation": "מיקום פגישה",
+    "address": "כתובת"
+  },
+  "MemberCard": {
+    "phone": "טלפון",
+    "email": "שלח הודעה",
+    "viewProfile": "צפה בפרופיל"
+  },
+  "Analytics": {
+    "title": "נתוני רשת BNI ישראל",
+    "overview": "סקירה כללית",
+    "totalMembers": "סה\"כ חברים",
+    "totalChapters": "סה\"כ קבוצות",
+    "avgChapterSize": "גודל קבוצה ממוצע",
+    "dataCompleteness": "שלמות נתונים",
+    "membersWithPhone": "חברים עם טלפון",
+    "membersWithDescription": "חברים עם תיאור עסקי",
+    "membersWithLogo": "חברים עם לוגו חברה",
+    "membersWithCity": "חברים עם עיר",
+    "membersWithArea": "חברים עם אזור",
+    "chapterSizeDistribution": "התפלגות גודל קבוצות",
+    "professionAnalysis": "ניתוח מקצועות",
+    "topProfessions": "15 המקצועות המובילים",
+    "topCities": "10 הערים המובילות",
+    "topAreas": "10 האזורים המובילים",
+    "chapterRankings": "דירוג קבוצות",
+    "largestChapters": "10 הקבוצות הגדולים ביותר",
+    "smallestChapters": "10 הקבוצות הקטנים ביותר",
+    "mostConnectedChapters": "10 הקבוצות המקושרים ביותר (תיאור עסקי)",
+    "chapterName": "שם קבוצה",
+    "memberCount": "מספר חברים",
+    "descriptionCoverage": "כיסוי תיאור"
+  }
+}

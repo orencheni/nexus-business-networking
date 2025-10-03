@@ -1,0 +1,38 @@
+{
+  "chapter_id": "80hH5Tue8munHtsXlawclQ%3D%3D",
+  "chapter_name": "בקעת אונו בהקמה",
+  "member_count": 1,
+  "meeting_date": "יום חמישי 8:00",
+  "location": "הספריה העירונית",
+  "address": "דרך הים 9גני תקווה",
+  "members": [
+    {
+      "name": "נחום כהן",
+      "role": "",
+      "company": "",
+      "phone": "",
+      "profession": "",
+      "email": "",
+      "address": "",
+      "encryptedMemberId": "",
+      "chapter_id": "",
+      "chapter_name": "בקעת אונו בהקמה",
+      "member_type": "table",
+      "phone_office": "",
+      "phone_direct": "",
+      "business_description": "",
+      "profile_photo_url": "",
+      "company_logo_url": "",
+      "chapter": "",
+      "sendmessage_userId": "",
+      "city": "",
+      "area": "",
+      "memberLink": "https://bni.co.il/iw/memberdetails?encryptedMemberId=&name=%D7%A0%D7%97%D7%95%D7%9D%20%D7%9B%D7%94%D7%9F",
+      "lat": 32.0642371,
+      "lng": 34.8738515,
+      "geo_precision": "chapter_fallback"
+    }
+  ],
+  "chapterLat": 32.0642371,
+  "chapterLng": 34.8738515
+}
